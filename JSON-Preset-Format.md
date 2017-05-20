@@ -1,0 +1,11 @@
+Bank_count = number of banks
+Bank_# = 
+    -> Effect_count = number of effect inside this bank
+    -> Effect_# =
+             -> Type = effect type
+             -> Index = unique number associated to this effect
+             -> Params_bank_count = number of params bank
+             -> Params_bank_# = List of all parameters values, see headers for order
+    -> Connections =
+             -> Connection_Count = number of connections
+             -> Connections = List of all connections by pairs, (Index:from_port_index ; Index:to_port_index)
